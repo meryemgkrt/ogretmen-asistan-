@@ -31,7 +31,7 @@ Kapatmak için terminalde `Ctrl + C` tuşlarına bas.
 ## Klasör yapısı (sonuç böyle görünmeli)
 
 ```
-Meryem-Al/
+ogretmen-asistani/
 ├─ index.html          ← sayfanın iskeleti
 ├─ package.json        ← projenin kimlik kartı ve kullandığı paketler
 ├─ vite.config.js      ← /api/ai adresini sunucuya bağlar (bilgisayarında)

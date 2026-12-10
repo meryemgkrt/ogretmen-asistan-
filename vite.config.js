@@ -10,7 +10,7 @@ function aiApi(apiKey, password) {
   const mount = (server) => {
     server.middlewares.use('/api/ai', (req, res) => { handleAI(req, res, { apiKey, password }) })
   }
-  return { name: 'meryem-ai-api', configureServer: mount, configurePreviewServer: mount }
+  return { name: 'ogretmen-asistani-api', configureServer: mount, configurePreviewServer: mount }
 }
 
 // https://vite.dev/config/

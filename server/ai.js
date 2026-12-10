@@ -271,7 +271,7 @@ export async function handleAI(req, res, { apiKey, password, requirePassword = f
     send({ type: "done", stopReason: final.stop_reason });
   } catch (err) {
     if (res.writableEnded || res.destroyed) return; // kullanıcı zaten ayrıldı
-    console.error("[meryem-ai] yapay zekâ isteği başarısız:", err?.message || err);
+    console.error("[ogretmen-asistani] yapay zekâ isteği başarısız:", err?.message || err);
     send({ type: "error", ...errorInfo(err) });
   }
   res.end();

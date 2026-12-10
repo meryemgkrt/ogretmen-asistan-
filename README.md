@@ -14,7 +14,7 @@ Built with [React](https://react.dev) 19 and [Vite](https://vite.dev) 8. Deploye
 
 ```powershell
 git clone <repository-url>
-cd Meryem-Al
+cd ogretmen-asistan-
 npm install
 npm run dev
 ```
@@ -51,7 +51,7 @@ Step-by-step instructions in Turkish are in [KURULUM.md](KURULUM.md).
 ## Project structure
 
 ```
-Meryem-Al/
+ogretmen-asistani/
 ├── api/ai.js         # Vercel function → server/ai.js (password required)
 ├── server/ai.js      # Claude handler: validation, KVKK checks, streaming
 ├── src/
